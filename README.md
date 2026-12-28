@@ -16,7 +16,7 @@ Web estática ultra rápida (HTML + CSS + JS puro) lista para desplegar gratis e
 - `robots.txt` y `sitemap.xml`: Archivos base para indexación en Google Search Console.
 
 ## Textos de ejemplo que debes reemplazar (Buscar y Reemplazar en Antigravity / VS Code)
-1. `[TU MARCA]` -> El nombre de tu marca.
-2. `[Tu Nombre]` -> Tu nombre o alias de creador.
-3. `TU-DOMINIO.com` -> Tu dominio propio o `tuusuario.github.io`.
+1. CREWDMOTORS -> El nombre de tu marca.
+2. CREWD -> Tu nombre o alias de creador.
+3. crwd -> Tu dominio propio o crwd@users.noreply.github.com.
 4. Enlaces de WhatsApp, Discord, YouTube, TikTok y correo en `comunidad.html`.
